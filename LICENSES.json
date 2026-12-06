@@ -1,0 +1,197 @@
+{
+ "_note": "Every file here may be bundled with Studio Bab only if its licence allows redistribution. Entries are CC0 (public domain) unless marked CC-BY-4.0, which needs the credit line shown in the app and in the video description.",
+ "models/hippo.glb": {
+  "name": "Hippo (low poly, rigged)",
+  "author": "Micket",
+  "source": "https://opengameart.org/node/17046",
+  "license": "CC0-1.0",
+  "notes": "converted from hippo.blend; original 0AD texture not included"
+ },
+ "models/zebra.glb": {
+  "name": "Zebra",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Walk",
+   "WalkSlow",
+   "Run",
+   "Jump",
+   "Death"
+  ]
+ },
+ "models/horse.glb": {
+  "name": "Horse",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Walk",
+   "WalkSlow",
+   "Run",
+   "Jump",
+   "Death"
+  ]
+ },
+ "models/cow.glb": {
+  "name": "Cow",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Walk",
+   "WalkSlow",
+   "Run",
+   "Jump",
+   "Death"
+  ]
+ },
+ "models/sheep.glb": {
+  "name": "Sheep",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Jump"
+  ]
+ },
+ "models/pig.glb": {
+  "name": "Pig",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Jump"
+  ]
+ },
+ "models/llama.glb": {
+  "name": "Llama",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Jump"
+  ]
+ },
+ "models/pug.glb": {
+  "name": "Pug",
+  "author": "Quaternius",
+  "source": "https://quaternius.itch.io/lowpoly-animated-animals",
+  "license": "CC0-1.0",
+  "clips": [
+   "Idle",
+   "Jump"
+  ]
+ },
+ "sky/sunset.hdr": {
+  "name": "Belfast Sunset (Pure Sky)",
+  "author": "Greg Zaal, Dimitrios Savva, Jarod Guest",
+  "source": "https://polyhaven.com/a/belfast_sunset_puresky",
+  "license": "CC0-1.0"
+ },
+ "sky/clouds.hdr": {
+  "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+  "author": "Poly Haven",
+  "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+  "license": "CC0-1.0"
+ },
+ "sky/overcast.hdr": {
+  "name": "Kloofendal Overcast (Pure Sky)",
+  "author": "Poly Haven",
+  "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+  "license": "CC0-1.0"
+ },
+ "models/kenney-car/*": {
+  "name": "Car Kit",
+  "author": "Kenney (www.kenney.nl)",
+  "source": "https://kenney.nl/assets/car-kit",
+  "license": "CC0-1.0",
+  "notes": "whole folder incl. Textures/colormap.png; Kenney License.txt says CC0, credit optional"
+ },
+ "models/kenney-suburban/*": {
+  "name": "City Kit (Suburban)",
+  "author": "Kenney (www.kenney.nl)",
+  "source": "https://kenney.nl/assets/city-kit-suburban",
+  "license": "CC0-1.0",
+  "notes": "whole folder incl. Textures/colormap.png; Kenney License.txt says CC0, credit optional"
+ },
+ "models/kenney-commercial/*": {
+  "name": "City Kit (Commercial)",
+  "author": "Kenney (www.kenney.nl)",
+  "source": "https://kenney.nl/assets/city-kit-commercial",
+  "license": "CC0-1.0",
+  "notes": "whole folder incl. Textures/colormap.png; Kenney License.txt says CC0, credit optional"
+ },
+ "models/kenney-nature/*": {
+  "name": "Nature Kit",
+  "author": "Kenney (www.kenney.nl)",
+  "source": "https://kenney.nl/assets/nature-kit",
+  "license": "CC0-1.0",
+  "notes": "whole folder incl. Textures/colormap.png; Kenney License.txt says CC0, credit optional"
+ },
+ "models/kenney-characters/*": {
+  "name": "Mini Characters",
+  "author": "Kenney (www.kenney.nl)",
+  "source": "https://kenney.nl/assets/mini-characters",
+  "license": "CC0-1.0",
+  "notes": "whole folder incl. Textures/colormap.png; Kenney License.txt says CC0, credit optional"
+ },
+ "sky/clear.hdr": {
+  "name": "kloofendal_43d_clear_puresky",
+  "author": "Greg Zaal",
+  "source": "https://polyhaven.com/a/kloofendal_43d_clear_puresky",
+  "license": "CC0-1.0"
+ },
+ "sky/golden.hdr": {
+  "name": "kloppenheim_06_puresky",
+  "author": "Greg Zaal, Jarod Guest",
+  "source": "https://polyhaven.com/a/kloppenheim_06_puresky",
+  "license": "CC0-1.0"
+ },
+ "sky/dusk.hdr": {
+  "name": "qwantani_dusk_2_puresky",
+  "author": "Greg Zaal, Jarod Guest",
+  "source": "https://polyhaven.com/a/qwantani_dusk_2_puresky",
+  "license": "CC0-1.0"
+ },
+ "sky/night.hdr": {
+  "name": "qwantani_night_puresky",
+  "author": "Greg Zaal, Jarod Guest",
+  "source": "https://polyhaven.com/a/qwantani_night_puresky",
+  "license": "CC0-1.0"
+ },
+ "models/polyhaven/*": {
+  "name": "Poly Haven photo-scanned models (75: street, city, history, coast, nature, home and office props; see models/index.json pack=polyhaven, src = Poly Haven id)",
+  "author": "Poly Haven contributors",
+  "source": "https://polyhaven.com/models",
+  "license": "CC0-1.0",
+  "notes": "1k glTF. Fetched with library/polyhaven.py (get/starter)."
+ },
+ "materials/*": {
+  "name": "Poly Haven PBR textures (diffuse + normal)",
+  "author": "Poly Haven contributors",
+  "source": "https://polyhaven.com/textures",
+  "license": "CC0-1.0",
+  "notes": "copied from the pak-watt skill"
+ },
+ "models/sketchfab/komodo.glb": {
+  "name": "Komodo",
+  "author": "denys4624",
+  "source": "https://sketchfab.com/denys4624",
+  "license": "CC-BY-4.0",
+  "credit": "\"Komodo\" by denys4624 (Sketchfab), CC BY 4.0, modified"
+ },
+ "models/sketchfab/parliament-building-id.glb": {
+  "name": "Low Poly DPR RI",
+  "author": "adbel7705",
+  "source": "https://sketchfab.com/adbel7705",
+  "license": "CC-BY-4.0",
+  "credit": "\"Low Poly DPR RI\" by adbel7705 (Sketchfab), CC BY 4.0, modified"
+ }
+}
